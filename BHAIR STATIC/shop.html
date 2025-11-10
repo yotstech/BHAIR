@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>B Hair — Shop</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-yH5K4e8+HehP5q6h6zGuvNwWIKz5s2VcpeVq16w7o0hBcz5GZp3c5D+4p3B8Pvtrv0t5z2Fj/3++RO9vL9z8DQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- JS -->
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header sticky" role="banner">
+    <div class="nav-inner container">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.png" alt="B Hair logo" class="brand-logo" />
+        <span class="brand-text">B Hair</span>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="cart-link" class="cart-link" href="cart.html" aria-label="View cart">
+          <svg class="cart-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9.5a2 2 0 0 1-2 1.5H9a2 2 0 0 1-2-1.5L5 4H3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <circle cx="10" cy="20" r="1" fill="currentColor"></circle>
+            <circle cx="18" cy="20" r="1" fill="currentColor"></circle>
+          </svg>
+          <span id="cart-count" class="cart-badge" aria-live="polite">0</span>
+        </a>
+
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Shop Content -->
+  <main class="container shop-container">
+    <section class="section">
+      <header class="shop-header">
+        <h1 class="shop-title">Luxury Hair Collection</h1>
+        <p class="shop-subtitle">Select length and order via WhatsApp.</p>
+      </header>
+
+      <div id="products" class="product-grid" aria-live="polite"></div>
+      <div id="loading" class="loading" hidden>Loading products…</div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>© <span id="year-shop"></span> B Hair</p>
+      </div>
+      <div class="footer-right socials">
+        <a id="whatsapp-link" class="social" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp fa-lg"></i>
+        </a>
+        <a href="https://instagram.com/yourprofile" target="_blank" class="social" aria-label="Instagram">
+          <i class="fab fa-instagram fa-lg"></i>
+        </a>
+        <a href="https://www.tiktok.com/@b_hair" target="_blank" class="social" aria-label="TikTok">
+          <i class="fab fa-tiktok fa-lg"></i>
+        </a>
+      </div>
+    </div>
+     <div class="footer-credit">
+      <p class="credit-text">Designed by <a href="https://yots-tech.vercel.app/" target="_blank" rel="noopener" class="credit-link">Yots Tech</a> developers</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year-shop').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

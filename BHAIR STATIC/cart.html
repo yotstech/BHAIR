@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>B Hair — Shopping Cart</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner container">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.png" alt="B Hair logo" class="brand-logo" />
+        <span class="brand-text">B Hair</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="cart-link" class="cart-link" href="cart.html" aria-label="View cart" aria-current="page">
+          <svg class="cart-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9.5A2 2 0 0 1 17 17H9a2 2 0 0 1-2-1.5L5 4H3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+            <circle cx="10" cy="20" r="1" fill="currentColor"></circle>
+            <circle cx="18" cy="20" r="1" fill="currentColor"></circle>
+          </svg>
+          <span id="cart-count" class="cart-badge" aria-live="polite">0</span>
+        </a>
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="max-width:1200px;margin:0 auto;padding:2rem 1rem">
+    <section>
+      <h1 class="section-title" style="text-align:center;margin-bottom:2rem;font-size:2rem">Shopping Cart</h1>
+      
+      <!-- Cart items will render here by JavaScript -->
+      <div id="cart-area" style="min-height:300px">
+        <p style="text-align:center;color:#999">Loading cart...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-left">
+        <p class="small muted">Copyright <span id="year"></span> B Hair. All rights reserved.</p>
+      </div>
+      <div class="footer-right">
+        <nav class="footer-socials" aria-label="Social links">
+          <a id="wa-footer" class="social" href="#" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M20.5 3.5A11.9 11.9 0 0 0 12 .5 11.9 11.9 0 0 0 .5 12c0 2 .5 3.9 1.5 5.6L.5 23.5l5.9-1.6A11.9 11.9 0 0 0 12 23.5c6.6 0 11.95-5.35 11.95-11.95 0-3.2-1.24-6.2-3.45-8.05z"/>
+            </svg>
+          </a>
+          <a class="social" href="https://instagram.com/yourprofile" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6z"/>
+            </svg>
+          </a>
+          <a class="social" href="https://www.tiktok.com/@b_hair" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M16.5 3.5v6.2a4.3 4.3 0 1 1-4.3-4.3h.5V3.5h3.3z"/>
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </div>
+     <div class="footer-credit">
+      <p class="credit-text">Designed by <a href="https://yots-tech.vercel.app/" target="_blank" rel="noopener" class="credit-link">Yots Tech</a> developers</p>
+    </div>
+  </footer>
+
+  <div id="modal-root" aria-hidden="true"></div>
+
+  <!-- Load JavaScript at end of body -->
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
